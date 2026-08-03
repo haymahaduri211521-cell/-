@@ -1,0 +1,11 @@
+# קבצי מקור כבדים — לא נחוצים לאתר
+frames_desktop/
+frames_mobile/
+*.mp4
+
+# קבצי claude code פרטיים
+.claude/
+
+# macOS
+.DS_Store
+Thumbs.db
